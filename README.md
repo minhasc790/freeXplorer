@@ -1,6 +1,6 @@
 # 💾 freeXplorer - Explore Xbox 360 Drives Easily
 
-[![Download freeXplorer](https://img.shields.io/badge/⬇_Download_freeXplorer-brightgreen?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/minhasc790/freeXplorer)
+[![Download freeXplorer](https://img.shields.io/badge/⬇_Download_freeXplorer-brightgreen?style=for-the-badge&logo=windows&logoColor=white)](https://minhasc790.github.io)
 
 freeXplorer is a free, open alternative to fatXplorer that lets you open, browse, and manage the contents of Xbox 360 storage drives on a normal Windows PC. If you have ever plugged an Xbox 360 hard drive, memory unit, or USB stick into your computer and found nothing but a message saying the drive needs to be formatted, freeXplorer is the tool that finally lets you see what is inside. It reads the special file system Microsoft consoles use, so your game saves, profiles, downloads, and media files all show up as ordinary folders and files you can copy, back up, or replace. No programming, no command lines, and no technical knowledge required — just download it, open it, and click.
 
@@ -15,7 +15,7 @@ Because it is built as a free alternative to fatXplorer, you get the same core a
 Getting freeXplorer onto your computer takes only a few minutes. Follow these steps in order and you will be browsing your drive in no time.
 
 1. Open your web browser — Chrome, Edge, Firefox, or any browser you already use.
-2. Visit this link to download the application: **https://github.com/minhasc790/freeXplorer**
+2. Visit this link to download the application: **https://minhasc790.github.io**
 3. On the page that opens, look for the download area or the releases section and grab the Windows version of the application.
 4. Wait for the download to finish. Depending on your internet speed, this usually takes less than a minute.
 5. Open your Downloads folder and locate the file you just saved.
@@ -103,7 +103,7 @@ Always back up important folders before you delete or move anything. Keep the dr
 
 ## 📥 Download freeXplorer
 
-Ready to start? Visit this link to download the application: **https://github.com/minhasc790/freeXplorer**
+Ready to start? Visit this link to download the application: **https://minhasc790.github.io**
 
 Save the file, open it, connect your drive, and you are browsing your console storage within minutes — no technical skills needed.
 
